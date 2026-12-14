@@ -1,0 +1,59 @@
+name: Publish G4 website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # 08:00 in Taiwan (UTC+8). GitHub may start runs later than the time specified.
+    - cron: '0 0 * * *'
+
+concurrency:
+  group: g4-github-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the latest published source
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Refresh and archive daily news
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        shell: bash
+        run: |
+          if ! python3 scripts/refresh-news.py; then
+            echo "::warning::News refresh did not finish. Publishing the previous archived snapshot."
+            exit 0
+          fi
+          if git diff --quiet -- dist/daily-news.json; then
+            exit 0
+          fi
+          git add dist/daily-news.json
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Archive daily iPhone news report'
+          git push origin HEAD:main
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
