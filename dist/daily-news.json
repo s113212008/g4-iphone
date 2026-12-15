@@ -1,7 +1,17 @@
 {
-  "checkedAt": "2026-12-14T22:27:48+08:00",
+  "checkedAt": "2026-12-15T08:59:14+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T00:28:43+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "9to5Mac Daily: December 14, 2026 – iOS 28 and watchOS 28 rumors",
+        "url": "https://9to5mac.com/2026/12/14/daily-december-14-2026/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/daily-december-14-2026"
+    },
     {
       "date": "2026-12-14",
       "published": "2026-12-14T12:04:51+00:00",
@@ -11,6 +21,174 @@
         "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new/"
       },
       "id": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T19:11:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
+        "url": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T14:41:32+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "John Ternus highlights two things he uses Siri AI for",
+        "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T18:29:50+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iPhone Handoff now rolling out on Verizon for $10 per month",
+        "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T21:18:16+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
+        "url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T16:34:59+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.4 will expand this Siri AI feature to more users, per leak",
+        "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T16:02:49+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 upgrades Apple Music in two ways, here’s what’s new",
+        "url": "https://9to5mac.com/2026/12/14/ios-27-3-upgrades-apple-music-in-two-ways-heres-whats-new/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/ios-27-3-upgrades-apple-music-in-two-ways-heres-whats-new"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T18:25:43+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Here are Apple’s full iOS 27.3 release notes for iPhone",
+        "url": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T18:14:02+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 is out, and some of its most useful changes are easy to miss",
+        "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T20:00:30+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here",
+        "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T20:36:13+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 gives Shortcuts app these new and improved features",
+        "url": "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T17:58:12+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Claude has a clever new trick for your iPhone Home Screen",
+        "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T18:51:20+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple shares 10 things to try with Siri AI after updating to iOS 27.3",
+        "url": "https://9to5mac.com/2026/12/14/apple-shares-10-things-to-try-with-siri-ai-after-updating-to-ios-27-3/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/apple-shares-10-things-to-try-with-siri-ai-after-updating-to-ios-27-3"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T18:15:51+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+        "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T18:28:46.506000+00:00",
+      "source": "Apple Newsroom",
+      "en": {
+        "title": "10 things to try with Siri AI",
+        "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
+      },
+      "zh": {
+        "title": "試試 Siri AI 的 10 種用法",
+        "url": "https://www.apple.com/tw/newsroom/2026/12/things-to-try-with-siri-ai/"
+      },
+      "id": "apple:things-to-try-with-siri-ai"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T18:31:09.857000+00:00",
+      "source": "Apple Newsroom",
+      "zh": {
+        "title": "Siri AI 今日推出繁體中文版",
+        "url": "https://www.apple.com/tw/newsroom/2026/12/siri-ai-is-available-today/"
+      },
+      "id": "apple:siri-ai-is-available-today"
+    },
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T18:33:05.339000+00:00",
+      "source": "Apple Newsroom",
+      "en": {
+        "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+      },
+      "zh": {
+        "title": "Apple 透過 27.3 版軟體更新，讓 Siri AI 功能更全面實用",
+        "url": "https://www.apple.com/tw/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+      },
+      "id": "apple:apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates"
     },
     {
       "date": "2026-12-13",
@@ -352,6 +530,94 @@
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-15T08:59:14+08:00",
+      "from": "2026-12-09",
+      "to": "2026-12-15",
+      "stories": [
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T00:28:43+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "9to5Mac Daily: December 14, 2026 – iOS 28 and watchOS 28 rumors",
+            "url": "https://9to5mac.com/2026/12/14/daily-december-14-2026/"
+          },
+          "id": "https://9to5mac.com/2026/12/14/daily-december-14-2026"
+        },
+        {
+          "date": "2026-12-14",
+          "published": "2026-12-14T12:04:51+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Watch the iPhone Duo hit a million folds, screen still looking & feeling like new",
+            "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new/"
+          },
+          "id": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new"
+        },
+        {
+          "date": "2026-12-14",
+          "published": "2026-12-14T19:11:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
+            "url": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners/"
+          },
+          "id": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners"
+        },
+        {
+          "date": "2026-12-14",
+          "published": "2026-12-14T14:41:32+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "John Ternus highlights two things he uses Siri AI for",
+            "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for/"
+          },
+          "id": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for"
+        },
+        {
+          "date": "2026-12-14",
+          "published": "2026-12-14T18:29:50+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone Handoff now rolling out on Verizon for $10 per month",
+            "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/"
+          },
+          "id": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month"
+        },
+        {
+          "date": "2026-12-14",
+          "published": "2026-12-14T21:18:16+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
+            "url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/"
+          },
+          "id": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3"
+        },
+        {
+          "date": "2026-12-14",
+          "published": "2026-12-14T16:34:59+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 will expand this Siri AI feature to more users, per leak",
+            "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/"
+          },
+          "id": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak"
+        },
+        {
+          "date": "2026-12-14",
+          "published": "2026-12-14T16:02:49+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 upgrades Apple Music in two ways, here’s what’s new",
+            "url": "https://9to5mac.com/2026/12/14/ios-27-3-upgrades-apple-music-in-two-ways-heres-whats-new/"
+          },
+          "id": "https://9to5mac.com/2026/12/14/ios-27-3-upgrades-apple-music-in-two-ways-heres-whats-new"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-14T22:27:48+08:00",
       "from": "2026-12-08",
