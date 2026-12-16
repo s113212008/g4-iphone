@@ -1,7 +1,157 @@
 {
-  "checkedAt": "2026-12-15T08:59:14+08:00",
+  "checkedAt": "2026-12-16T08:47:48+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T23:54:49+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone",
+        "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T19:15:30+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.4 expands Siri AI voice customization to more users",
+        "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T19:00:46+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.4 adds new Image Search feature to Safari",
+        "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T15:09:31+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 gives Siri AI these 30+ new app actions, as revealed by Apple",
+        "url": "https://9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T15:46:34+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 adds all-new Apple Health app, details here",
+        "url": "https://9to5mac.com/2026/12/15/ios-27-3-adds-all-new-apple-health-app-details-here/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/ios-27-3-adds-all-new-apple-health-app-details-here"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T12:18:56+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iCloud Private Relay privacy failure is back in iOS 27.3",
+        "url": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T13:30:35+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3",
+        "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T15:27:23+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Here’s a potential way to make sense of the iPhone 20 Pro rumors",
+        "url": "https://9to5mac.com/2026/12/15/heres-a-potential-way-to-make-sense-of-the-iphone-20-pro-rumors/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/heres-a-potential-way-to-make-sense-of-the-iphone-20-pro-rumors"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T20:16:31+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Everything new in iOS 27.4 beta 1 so far",
+        "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T23:45:38+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "9to5Mac Daily: December 15, 2026 – iOS 27.3 now available, here’s what’s new",
+        "url": "https://9to5mac.com/2026/12/15/daily-december-15-2026/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/daily-december-15-2026"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T18:06:28+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple releases first iOS 27.4 developer beta for iPhone",
+        "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T20:52:43+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
+        "url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T16:02:24+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
+        "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T17:59:48+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple Home gets upgraded in two ways with iOS 27.3",
+        "url": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T02:30:15+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "There are now more than half a million iPhone Duo-ready apps",
+        "url": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps"
+    },
     {
       "date": "2026-12-15",
       "published": "2026-12-15T00:28:43+00:00",
@@ -11,6 +161,16 @@
         "url": "https://9to5mac.com/2026/12/14/daily-december-14-2026/"
       },
       "id": "https://9to5mac.com/2026/12/14/daily-december-14-2026"
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T02:09:36+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple Intelligence to get more powerful servers in 2027, per report",
+        "url": "https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report/"
+      },
+      "id": "https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report"
     },
     {
       "date": "2026-12-14",
@@ -530,6 +690,94 @@
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-16T08:47:48+08:00",
+      "from": "2026-12-10",
+      "to": "2026-12-16",
+      "stories": [
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T23:54:49+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone",
+            "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/"
+          },
+          "id": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone"
+        },
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T19:15:30+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 expands Siri AI voice customization to more users",
+            "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/"
+          },
+          "id": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users"
+        },
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T19:00:46+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 adds new Image Search feature to Safari",
+            "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/"
+          },
+          "id": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari"
+        },
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T15:09:31+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 gives Siri AI these 30+ new app actions, as revealed by Apple",
+            "url": "https://9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple/"
+          },
+          "id": "https://9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple"
+        },
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T15:46:34+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 adds all-new Apple Health app, details here",
+            "url": "https://9to5mac.com/2026/12/15/ios-27-3-adds-all-new-apple-health-app-details-here/"
+          },
+          "id": "https://9to5mac.com/2026/12/15/ios-27-3-adds-all-new-apple-health-app-details-here"
+        },
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T12:18:56+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iCloud Private Relay privacy failure is back in iOS 27.3",
+            "url": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/"
+          },
+          "id": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3"
+        },
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T13:30:35+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3",
+            "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/"
+          },
+          "id": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3"
+        },
+        {
+          "date": "2026-12-15",
+          "published": "2026-12-15T15:27:23+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Here’s a potential way to make sense of the iPhone 20 Pro rumors",
+            "url": "https://9to5mac.com/2026/12/15/heres-a-potential-way-to-make-sense-of-the-iphone-20-pro-rumors/"
+          },
+          "id": "https://9to5mac.com/2026/12/15/heres-a-potential-way-to-make-sense-of-the-iphone-20-pro-rumors"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-15T08:59:14+08:00",
       "from": "2026-12-09",
