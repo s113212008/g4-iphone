@@ -1,7 +1,107 @@
 {
-  "checkedAt": "2026-12-16T08:47:48+08:00",
+  "checkedAt": "2026-12-17T08:23:14+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-17",
+      "published": "2026-12-17T00:09:01+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+        "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T19:05:33+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
+        "url": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T16:24:36+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 upgrades Apple’s Calendar app, here’s what’s new",
+        "url": "https://9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T15:46:14+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 makes Apple One Premier better than ever",
+        "url": "https://9to5mac.com/2026/12/16/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T20:47:30+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 has three new features I’ve used almost every day",
+        "url": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T17:00:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Halide 3.5 makes it faster to take iPhone photos and easier to pick the best one",
+        "url": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T23:33:23+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+        "url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/daily-december-16-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T14:53:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Amazon’s iPhone app adds dark mode, here’s how to enable it",
+        "url": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T12:44:23+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
+        "url": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/"
+      },
+      "id": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements"
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T02:58:09+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "The Weather Channel’s new iPhone app can tell you why your flight might be delayed",
+        "url": "https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad/"
+      },
+      "id": "https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad"
+    },
     {
       "date": "2026-12-15",
       "published": "2026-12-15T23:54:49+00:00",
@@ -690,6 +790,94 @@
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-17T08:23:14+08:00",
+      "from": "2026-12-11",
+      "to": "2026-12-17",
+      "stories": [
+        {
+          "date": "2026-12-17",
+          "published": "2026-12-17T00:09:01+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+            "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/"
+          },
+          "id": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac"
+        },
+        {
+          "date": "2026-12-16",
+          "published": "2026-12-16T19:05:33+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
+            "url": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/"
+          },
+          "id": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video"
+        },
+        {
+          "date": "2026-12-16",
+          "published": "2026-12-16T16:24:36+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 upgrades Apple’s Calendar app, here’s what’s new",
+            "url": "https://9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new/"
+          },
+          "id": "https://9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new"
+        },
+        {
+          "date": "2026-12-16",
+          "published": "2026-12-16T15:46:14+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 makes Apple One Premier better than ever",
+            "url": "https://9to5mac.com/2026/12/16/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade/"
+          },
+          "id": "https://9to5mac.com/2026/12/16/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade"
+        },
+        {
+          "date": "2026-12-16",
+          "published": "2026-12-16T20:47:30+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 has three new features I’ve used almost every day",
+            "url": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/"
+          },
+          "id": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day"
+        },
+        {
+          "date": "2026-12-16",
+          "published": "2026-12-16T17:00:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Halide 3.5 makes it faster to take iPhone photos and easier to pick the best one",
+            "url": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/"
+          },
+          "id": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings"
+        },
+        {
+          "date": "2026-12-16",
+          "published": "2026-12-16T23:33:23+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+            "url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/"
+          },
+          "id": "https://9to5mac.com/2026/12/16/daily-december-16-2026"
+        },
+        {
+          "date": "2026-12-16",
+          "published": "2026-12-16T14:53:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Amazon’s iPhone app adds dark mode, here’s how to enable it",
+            "url": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it/"
+          },
+          "id": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-16T08:47:48+08:00",
       "from": "2026-12-10",
