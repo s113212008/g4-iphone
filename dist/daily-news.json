@@ -1,7 +1,87 @@
 {
-  "checkedAt": "2026-12-18T08:22:09+08:00",
+  "checkedAt": "2026-12-19T08:21:46+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T15:37:47+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
+        "url": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting"
+    },
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T13:23:01+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details",
+        "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks"
+    },
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T18:23:30+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+        "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more"
+    },
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T20:42:33+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
+        "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model"
+    },
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T15:13:28+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 adds new features in six iPhone apps, details here",
+        "url": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here"
+    },
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T23:46:40+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
+        "url": "https://9to5mac.com/2026/12/18/daily-december-18-2026/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/daily-december-18-2026"
+    },
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T16:15:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+        "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing"
+    },
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T19:45:46+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Channels cord-cutting app adds iPhone Duo support, much more",
+        "url": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features"
+    },
     {
       "date": "2026-12-17",
       "published": "2026-12-17T22:14:07+00:00",
@@ -900,6 +980,94 @@
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-19T08:21:46+08:00",
+      "from": "2026-12-13",
+      "to": "2026-12-19",
+      "stories": [
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T15:37:47+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
+            "url": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T13:23:01+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details",
+            "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T18:23:30+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+            "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T20:42:33+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
+            "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T15:13:28+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 adds new features in six iPhone apps, details here",
+            "url": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T23:46:40+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
+            "url": "https://9to5mac.com/2026/12/18/daily-december-18-2026/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/daily-december-18-2026"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T16:15:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+            "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T19:45:46+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Channels cord-cutting app adds iPhone Duo support, much more",
+            "url": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-18T08:22:09+08:00",
       "from": "2026-12-12",
