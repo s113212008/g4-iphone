@@ -1,7 +1,37 @@
 {
-  "checkedAt": "2026-12-19T08:21:46+08:00",
+  "checkedAt": "2026-12-20T08:13:23+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-19",
+      "published": "2026-12-19T14:25:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
+        "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/"
+      },
+      "id": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac"
+    },
+    {
+      "date": "2026-12-19",
+      "published": "2026-12-19T22:11:01+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple says its Siri team is building the ‘next generation of agents’",
+        "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/"
+      },
+      "id": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device"
+    },
+    {
+      "date": "2026-12-19",
+      "published": "2026-12-19T04:00:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+        "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/"
+      },
+      "id": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad"
+    },
     {
       "date": "2026-12-18",
       "published": "2026-12-18T15:37:47+00:00",
@@ -980,6 +1010,94 @@
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-20T08:13:23+08:00",
+      "from": "2026-12-14",
+      "to": "2026-12-20",
+      "stories": [
+        {
+          "date": "2026-12-19",
+          "published": "2026-12-19T14:25:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
+            "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/"
+          },
+          "id": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac"
+        },
+        {
+          "date": "2026-12-19",
+          "published": "2026-12-19T22:11:01+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Apple says its Siri team is building the ‘next generation of agents’",
+            "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/"
+          },
+          "id": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device"
+        },
+        {
+          "date": "2026-12-19",
+          "published": "2026-12-19T04:00:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+            "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T15:37:47+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
+            "url": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T13:23:01+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details",
+            "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T18:23:30+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+            "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T20:42:33+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
+            "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model"
+        },
+        {
+          "date": "2026-12-18",
+          "published": "2026-12-18T15:13:28+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3 adds new features in six iPhone apps, details here",
+            "url": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/"
+          },
+          "id": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-19T08:21:46+08:00",
       "from": "2026-12-13",
