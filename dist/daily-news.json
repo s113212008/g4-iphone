@@ -1,7 +1,77 @@
 {
-  "checkedAt": "2026-12-21T08:34:14+08:00",
+  "checkedAt": "2026-12-22T08:25:08+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T21:11:27+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "X for iPhone gets its long-overdue Liquid Glass redesign",
+        "url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/"
+      },
+      "id": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone"
+    },
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T15:25:54+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "The hardware and software reasons for photographers to choose iPhone over Android",
+        "url": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android/"
+      },
+      "id": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android"
+    },
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T13:21:59+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
+        "url": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/"
+      },
+      "id": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said"
+    },
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T15:20:41+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Messages got two feature upgrades it really needed in iOS 27",
+        "url": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27/"
+      },
+      "id": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27"
+    },
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T21:22:23+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
+        "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/"
+      },
+      "id": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for"
+    },
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:21:33+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
+        "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough/"
+      },
+      "id": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough"
+    },
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T18:39:21+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
+        "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/"
+      },
+      "id": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new"
+    },
     {
       "date": "2026-12-20",
       "published": "2026-12-20T17:44:44+00:00",
@@ -1040,6 +1110,94 @@
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-22T08:25:08+08:00",
+      "from": "2026-12-16",
+      "to": "2026-12-22",
+      "stories": [
+        {
+          "date": "2026-12-21",
+          "published": "2026-12-21T21:11:27+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "X for iPhone gets its long-overdue Liquid Glass redesign",
+            "url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/"
+          },
+          "id": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone"
+        },
+        {
+          "date": "2026-12-21",
+          "published": "2026-12-21T15:25:54+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "The hardware and software reasons for photographers to choose iPhone over Android",
+            "url": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android/"
+          },
+          "id": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android"
+        },
+        {
+          "date": "2026-12-21",
+          "published": "2026-12-21T13:21:59+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
+            "url": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/"
+          },
+          "id": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said"
+        },
+        {
+          "date": "2026-12-21",
+          "published": "2026-12-21T15:20:41+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Messages got two feature upgrades it really needed in iOS 27",
+            "url": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27/"
+          },
+          "id": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27"
+        },
+        {
+          "date": "2026-12-21",
+          "published": "2026-12-21T21:22:23+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
+            "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/"
+          },
+          "id": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for"
+        },
+        {
+          "date": "2026-12-21",
+          "published": "2026-12-21T12:21:33+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
+            "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough/"
+          },
+          "id": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough"
+        },
+        {
+          "date": "2026-12-21",
+          "published": "2026-12-21T18:39:21+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
+            "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/"
+          },
+          "id": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new"
+        },
+        {
+          "date": "2026-12-20",
+          "published": "2026-12-20T17:44:44+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+            "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/"
+          },
+          "id": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-21T08:34:14+08:00",
       "from": "2026-12-15",
