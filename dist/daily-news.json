@@ -1,7 +1,157 @@
 {
-  "checkedAt": "2026-12-22T08:25:08+08:00",
+  "checkedAt": "2026-12-23T08:22:29+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T21:21:35+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
+        "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T19:55:35+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
+        "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T21:48:30+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
+        "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T18:29:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iPhone Air 2 is coming, here’s everything we know so far",
+        "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T12:15:11+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iPhone 18 camera changes intended to cut costs, says leaker",
+        "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T12:44:16+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+        "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T20:21:24+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27 lets you use two iPhones with the same phone number",
+        "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T14:40:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+        "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T19:15:11+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
+        "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T22:00:35+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+        "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T21:43:27+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+        "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T15:20:55+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
+        "url": "https://9to5mac.com/2026/12/22/happy-hour-622/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/happy-hour-622"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T20:07:05+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Claude can now sign in to websites for you on iPhone and Mac",
+        "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T18:44:17+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
+        "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more"
+    },
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T14:45:50+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple explains how to take care of your iPhone Duo",
+        "url": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo/"
+      },
+      "id": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo"
+    },
     {
       "date": "2026-12-21",
       "published": "2026-12-21T21:11:27+00:00",
@@ -1063,53 +1213,97 @@
         "url": "https://www.apple.com/tw/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
       },
       "id": "apple:apple-partnerships-expand-access-to-news-content-in-siri-ai-responses"
-    },
-    {
-      "date": "2026-11-03",
-      "published": "2026-11-03T05:49:51.087000+00:00",
-      "source": "Apple Newsroom",
-      "en": {
-        "title": "Apple reports fourth quarter results",
-        "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
-      },
-      "zh": {
-        "title": "Apple 公布第四季財務報告",
-        "url": "https://www.apple.com/tw/newsroom/2026/11/apple-reports-fourth-quarter-results/"
-      },
-      "id": "apple:apple-reports-fourth-quarter-results"
-    },
-    {
-      "date": "2026-10-26",
-      "published": "2026-10-26T18:38:30.256000+00:00",
-      "source": "Apple Newsroom",
-      "zh": {
-        "title": "Siri AI 即日起支援更多語言",
-        "url": "https://www.apple.com/tw/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/"
-      },
-      "id": "apple:siri-ai-is-available-in-more-languages-starting-today"
-    },
-    {
-      "date": "2026-10-23",
-      "published": "2026-10-23T10:59:37.298000+00:00",
-      "source": "Apple Newsroom",
-      "zh": {
-        "title": "iPhone Duo 抵達全球 Apple 直營店",
-        "url": "https://www.apple.com/tw/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/"
-      },
-      "id": "apple:iphone-duo-arrives-at-apple-store-locations-worldwide"
-    },
-    {
-      "date": "2026-10-22",
-      "published": "2026-10-22T12:18:23.694000+00:00",
-      "source": "Apple Newsroom",
-      "zh": {
-        "title": "開發者為 iPhone Duo 帶來精彩的全新 app 體驗",
-        "url": "https://www.apple.com/tw/newsroom/2026/10/developers-bring-incredible-new-app-experiences-to-iphone-duo/"
-      },
-      "id": "apple:developers-bring-incredible-new-app-experiences-to-iphone-duo"
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-23T08:22:29+08:00",
+      "from": "2026-12-17",
+      "to": "2026-12-23",
+      "stories": [
+        {
+          "date": "2026-12-22",
+          "published": "2026-12-22T21:21:35+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
+            "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+          },
+          "id": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories"
+        },
+        {
+          "date": "2026-12-22",
+          "published": "2026-12-22T19:55:35+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
+            "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/"
+          },
+          "id": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad"
+        },
+        {
+          "date": "2026-12-22",
+          "published": "2026-12-22T21:48:30+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
+            "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/"
+          },
+          "id": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates"
+        },
+        {
+          "date": "2026-12-22",
+          "published": "2026-12-22T18:29:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone Air 2 is coming, here’s everything we know so far",
+            "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/"
+          },
+          "id": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far"
+        },
+        {
+          "date": "2026-12-22",
+          "published": "2026-12-22T12:15:11+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone 18 camera changes intended to cut costs, says leaker",
+            "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/"
+          },
+          "id": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker"
+        },
+        {
+          "date": "2026-12-22",
+          "published": "2026-12-22T12:44:16+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+            "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/"
+          },
+          "id": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator"
+        },
+        {
+          "date": "2026-12-22",
+          "published": "2026-12-22T20:21:24+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27 lets you use two iPhones with the same phone number",
+            "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/"
+          },
+          "id": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number"
+        },
+        {
+          "date": "2026-12-22",
+          "published": "2026-12-22T14:40:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+            "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/"
+          },
+          "id": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-22T08:25:08+08:00",
       "from": "2026-12-16",
