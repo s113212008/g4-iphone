@@ -1,7 +1,37 @@
 {
-  "checkedAt": "2026-12-24T08:25:08+08:00",
+  "checkedAt": "2026-12-25T08:26:22+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-24",
+      "published": "2026-12-24T12:32:38+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+        "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/"
+      },
+      "id": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter"
+    },
+    {
+      "date": "2026-12-24",
+      "published": "2026-12-24T12:53:40+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
+        "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/"
+      },
+      "id": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs"
+    },
+    {
+      "date": "2026-12-24",
+      "published": "2026-12-24T21:04:38+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+        "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/"
+      },
+      "id": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately"
+    },
     {
       "date": "2026-12-23",
       "published": "2026-12-23T15:59:03+00:00",
@@ -1179,39 +1209,97 @@
         "url": "https://9to5mac.com/2026/12/09/best-messages-features-iphone/"
       },
       "id": "https://9to5mac.com/2026/12/09/best-messages-features-iphone"
-    },
-    {
-      "date": "2026-12-09",
-      "published": "2026-12-09T16:39:49+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "iPhone Duo now available for pickup at nearly every US Apple Store",
-        "url": "https://9to5mac.com/2026/12/09/iphone-duo-now-available-for-pickup-at-nearly-every-us-apple-store/"
-      },
-      "id": "https://9to5mac.com/2026/12/09/iphone-duo-now-available-for-pickup-at-nearly-every-us-apple-store"
-    },
-    {
-      "date": "2026-12-09",
-      "published": "2026-12-09T18:38:09+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "iOS 27’s Wallet app adds clever new feature I’ve needed many times before",
-        "url": "https://9to5mac.com/2026/12/09/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash/"
-      },
-      "id": "https://9to5mac.com/2026/12/09/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash"
-    },
-    {
-      "date": "2026-12-09",
-      "published": "2026-12-09T15:24:49+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "iOS 27.3 has three new changes just added this week",
-        "url": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
-      },
-      "id": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week"
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-25T08:26:22+08:00",
+      "from": "2026-12-19",
+      "to": "2026-12-25",
+      "stories": [
+        {
+          "date": "2026-12-24",
+          "published": "2026-12-24T12:32:38+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+            "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/"
+          },
+          "id": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter"
+        },
+        {
+          "date": "2026-12-24",
+          "published": "2026-12-24T12:53:40+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
+            "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/"
+          },
+          "id": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs"
+        },
+        {
+          "date": "2026-12-24",
+          "published": "2026-12-24T21:04:38+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+            "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/"
+          },
+          "id": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately"
+        },
+        {
+          "date": "2026-12-23",
+          "published": "2026-12-23T15:59:03+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
+            "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/"
+          },
+          "id": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes"
+        },
+        {
+          "date": "2026-12-23",
+          "published": "2026-12-23T15:38:28+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
+            "url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it/"
+          },
+          "id": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it"
+        },
+        {
+          "date": "2026-12-23",
+          "published": "2026-12-23T15:19:29+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone 20 Pro: Three new features coming next year",
+            "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/"
+          },
+          "id": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year"
+        },
+        {
+          "date": "2026-12-23",
+          "published": "2026-12-23T18:58:42+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
+            "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/"
+          },
+          "id": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it"
+        },
+        {
+          "date": "2026-12-23",
+          "published": "2026-12-23T19:45:07+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
+            "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/"
+          },
+          "id": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-24T08:25:08+08:00",
       "from": "2026-12-18",
