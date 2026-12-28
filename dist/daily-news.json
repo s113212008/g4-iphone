@@ -1,7 +1,27 @@
 {
-  "checkedAt": "2026-12-27T08:20:10+08:00",
+  "checkedAt": "2026-12-28T08:23:44+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-27",
+      "published": "2026-12-27T21:11:54+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+        "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/"
+      },
+      "id": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more"
+    },
+    {
+      "date": "2026-12-27",
+      "published": "2026-12-27T15:30:32+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+        "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/"
+      },
+      "id": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027"
+    },
     {
       "date": "2026-12-26",
       "published": "2026-12-26T18:53:27+00:00",
@@ -1189,29 +1209,97 @@
         "url": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade/"
       },
       "id": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade"
-    },
-    {
-      "date": "2026-12-10",
-      "published": "2026-12-10T22:20:48+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
-        "url": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/"
-      },
-      "id": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring"
-    },
-    {
-      "date": "2026-12-10",
-      "published": "2026-12-10T18:00:30+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Apple ramps up iPhone Duo marketing as in-store stock arrives",
-        "url": "https://9to5mac.com/2026/12/10/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-improves/"
-      },
-      "id": "https://9to5mac.com/2026/12/10/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-improves"
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-28T08:23:44+08:00",
+      "from": "2026-12-22",
+      "to": "2026-12-28",
+      "stories": [
+        {
+          "date": "2026-12-27",
+          "published": "2026-12-27T21:11:54+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+            "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/"
+          },
+          "id": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more"
+        },
+        {
+          "date": "2026-12-27",
+          "published": "2026-12-27T15:30:32+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+            "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/"
+          },
+          "id": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027"
+        },
+        {
+          "date": "2026-12-26",
+          "published": "2026-12-26T18:53:27+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+            "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/"
+          },
+          "id": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility"
+        },
+        {
+          "date": "2026-12-25",
+          "published": "2026-12-25T01:33:46+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+            "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/"
+          },
+          "id": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
+        },
+        {
+          "date": "2026-12-24",
+          "published": "2026-12-24T12:32:38+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+            "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/"
+          },
+          "id": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter"
+        },
+        {
+          "date": "2026-12-24",
+          "published": "2026-12-24T12:53:40+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
+            "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/"
+          },
+          "id": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs"
+        },
+        {
+          "date": "2026-12-24",
+          "published": "2026-12-24T21:04:38+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+            "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/"
+          },
+          "id": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately"
+        },
+        {
+          "date": "2026-12-23",
+          "published": "2026-12-23T15:59:03+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
+            "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/"
+          },
+          "id": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-27T08:20:10+08:00",
       "from": "2026-12-21",
