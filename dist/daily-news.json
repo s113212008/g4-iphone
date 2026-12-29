@@ -1,7 +1,47 @@
 {
-  "checkedAt": "2026-12-28T08:23:44+08:00",
+  "checkedAt": "2026-12-29T08:43:35+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-28",
+      "published": "2026-12-28T18:29:12+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+        "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/"
+      },
+      "id": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users"
+    },
+    {
+      "date": "2026-12-28",
+      "published": "2026-12-28T18:02:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+        "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/"
+      },
+      "id": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories"
+    },
+    {
+      "date": "2026-12-28",
+      "published": "2026-12-28T13:58:41+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
+        "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/"
+      },
+      "id": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design"
+    },
+    {
+      "date": "2026-12-28",
+      "published": "2026-12-28T18:52:22+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+        "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+      },
+      "id": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews"
+    },
     {
       "date": "2026-12-27",
       "published": "2026-12-27T21:11:54+00:00",
@@ -1169,49 +1209,97 @@
         "url": "https://9to5mac.com/2026/12/10/siri-cofounder-wants-to-ensure-ai-agents-get-the-best-deal-for-us-when-shopping/"
       },
       "id": "https://9to5mac.com/2026/12/10/siri-cofounder-wants-to-ensure-ai-agents-get-the-best-deal-for-us-when-shopping"
-    },
-    {
-      "date": "2026-12-10",
-      "published": "2026-12-10T20:49:22+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "New ‘iPhone 20’ leak raises a very big question about Apple’s lineup",
-        "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/"
-      },
-      "id": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup"
-    },
-    {
-      "date": "2026-12-10",
-      "published": "2026-12-10T14:52:21+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "iOS 27.3 adds two new features that should prove instant favorites",
-        "url": "https://9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites/"
-      },
-      "id": "https://9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites"
-    },
-    {
-      "date": "2026-12-10",
-      "published": "2026-12-10T17:19:57+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "9to5Mac Daily: December 10, 2026 – iPhone 20 Pro rumors, more",
-        "url": "https://9to5mac.com/2026/12/10/daily-december-10-2026/"
-      },
-      "id": "https://9to5mac.com/2026/12/10/daily-december-10-2026"
-    },
-    {
-      "date": "2026-12-10",
-      "published": "2026-12-10T16:56:31+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "CarPlay gets better in iOS 27.3 with convenient new upgrade",
-        "url": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade/"
-      },
-      "id": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade"
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-29T08:43:35+08:00",
+      "from": "2026-12-23",
+      "to": "2026-12-29",
+      "stories": [
+        {
+          "date": "2026-12-28",
+          "published": "2026-12-28T18:29:12+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+            "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/"
+          },
+          "id": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users"
+        },
+        {
+          "date": "2026-12-28",
+          "published": "2026-12-28T18:02:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+            "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/"
+          },
+          "id": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories"
+        },
+        {
+          "date": "2026-12-28",
+          "published": "2026-12-28T13:58:41+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
+            "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/"
+          },
+          "id": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design"
+        },
+        {
+          "date": "2026-12-28",
+          "published": "2026-12-28T18:52:22+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+            "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+          },
+          "id": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews"
+        },
+        {
+          "date": "2026-12-27",
+          "published": "2026-12-27T21:11:54+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+            "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/"
+          },
+          "id": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more"
+        },
+        {
+          "date": "2026-12-27",
+          "published": "2026-12-27T15:30:32+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+            "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/"
+          },
+          "id": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027"
+        },
+        {
+          "date": "2026-12-26",
+          "published": "2026-12-26T18:53:27+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+            "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/"
+          },
+          "id": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility"
+        },
+        {
+          "date": "2026-12-25",
+          "published": "2026-12-25T01:33:46+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+            "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/"
+          },
+          "id": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-28T08:23:44+08:00",
       "from": "2026-12-22",
