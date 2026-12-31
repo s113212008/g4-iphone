@@ -1,7 +1,67 @@
 {
-  "checkedAt": "2026-12-30T08:24:35+08:00",
+  "checkedAt": "2026-12-31T08:24:39+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-30",
+      "published": "2026-12-30T14:58:50+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "New iPhone 20 Pro leak signals an unexpected size change",
+        "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/"
+      },
+      "id": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change"
+    },
+    {
+      "date": "2026-12-30",
+      "published": "2026-12-30T19:45:59+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 28: Three new iPhone features rumored for next year",
+        "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/"
+      },
+      "id": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year"
+    },
+    {
+      "date": "2026-12-30",
+      "published": "2026-12-30T15:45:10+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27 adds new Messages app setting I instantly started using",
+        "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/"
+      },
+      "id": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using"
+    },
+    {
+      "date": "2026-12-30",
+      "published": "2026-12-30T12:15:00+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
+        "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/"
+      },
+      "id": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen"
+    },
+    {
+      "date": "2026-12-30",
+      "published": "2026-12-30T15:20:41+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.4 hints at button change on future iPhone models",
+        "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/"
+      },
+      "id": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models"
+    },
+    {
+      "date": "2026-12-30",
+      "published": "2026-12-30T16:51:19+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+        "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/"
+      },
+      "id": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss"
+    },
     {
       "date": "2026-12-29",
       "published": "2026-12-29T23:05:08+00:00",
@@ -1145,73 +1205,97 @@
         "url": "https://www.apple.com/tw/newsroom/2026/12/siri-ai-is-available-today/"
       },
       "id": "apple:siri-ai-is-available-today"
-    },
-    {
-      "date": "2026-12-14",
-      "published": "2026-12-14T18:33:05.339000+00:00",
-      "source": "Apple Newsroom",
-      "en": {
-        "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-        "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
-      },
-      "zh": {
-        "title": "Apple 透過 27.3 版軟體更新，讓 Siri AI 功能更全面實用",
-        "url": "https://www.apple.com/tw/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
-      },
-      "id": "apple:apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates"
-    },
-    {
-      "date": "2026-12-13",
-      "published": "2026-12-13T15:25:00+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "iOS 28 could revamp iPhone multitasking, per report",
-        "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
-      },
-      "id": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report"
-    },
-    {
-      "date": "2026-12-12",
-      "published": "2026-12-12T16:33:49+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Matic made the iPhone of robot vacuums, and now it’s giving us a look at what’s next",
-        "url": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/"
-      },
-      "id": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027"
-    },
-    {
-      "date": "2026-12-12",
-      "published": "2026-12-12T18:50:24+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk",
-        "url": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/"
-      },
-      "id": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe"
-    },
-    {
-      "date": "2026-12-12",
-      "published": "2026-12-12T21:33:21+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
-        "url": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/"
-      },
-      "id": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo"
-    },
-    {
-      "date": "2026-12-11",
-      "published": "2026-12-11T14:37:11+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Next year’s iPhone Pro models will have two unique designs, per leak",
-        "url": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/"
-      },
-      "id": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak"
     }
   ],
   "reports": [
+    {
+      "executedAt": "2026-12-31T08:24:39+08:00",
+      "from": "2026-12-25",
+      "to": "2026-12-31",
+      "stories": [
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T14:58:50+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "New iPhone 20 Pro leak signals an unexpected size change",
+            "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T19:45:59+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 28: Three new iPhone features rumored for next year",
+            "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T15:45:10+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27 adds new Messages app setting I instantly started using",
+            "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T12:15:00+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
+            "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T15:20:41+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 hints at button change on future iPhone models",
+            "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T16:51:19+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+            "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss"
+        },
+        {
+          "date": "2026-12-29",
+          "published": "2026-12-29T23:05:08+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+            "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/"
+          },
+          "id": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone"
+        },
+        {
+          "date": "2026-12-29",
+          "published": "2026-12-29T21:16:50+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
+            "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/"
+          },
+          "id": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-30T08:24:35+08:00",
       "from": "2026-12-24",
