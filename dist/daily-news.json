@@ -1,7 +1,67 @@
 {
-  "checkedAt": "2026-12-31T08:24:39+08:00",
+  "checkedAt": "2027-01-01T08:24:50+08:00",
   "unavailable": [],
   "stories": [
+    {
+      "date": "2026-12-31",
+      "published": "2026-12-31T14:25:16+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iPhone users now getting new payout from $95 million Siri settlement",
+        "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/"
+      },
+      "id": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement"
+    },
+    {
+      "date": "2026-12-31",
+      "published": "2026-12-31T15:25:28+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+        "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/"
+      },
+      "id": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change"
+    },
+    {
+      "date": "2026-12-31",
+      "published": "2026-12-31T17:10:35+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+        "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/"
+      },
+      "id": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming"
+    },
+    {
+      "date": "2026-12-31",
+      "published": "2026-12-31T16:07:38+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+        "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/"
+      },
+      "id": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage"
+    },
+    {
+      "date": "2026-12-31",
+      "published": "2026-12-31T18:31:52+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
+        "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/"
+      },
+      "id": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad"
+    },
+    {
+      "date": "2026-12-31",
+      "published": "2026-12-31T13:42:15+00:00",
+      "source": "9to5Mac",
+      "en": {
+        "title": "9to5Mac Product of the Year: iPhone Duo",
+        "url": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo/"
+      },
+      "id": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo"
+    },
     {
       "date": "2026-12-30",
       "published": "2026-12-30T14:58:50+00:00",
@@ -1141,73 +1201,97 @@
         "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/"
       },
       "id": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here"
-    },
-    {
-      "date": "2026-12-14",
-      "published": "2026-12-14T20:36:13+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "iOS 27.3 gives Shortcuts app these new and improved features",
-        "url": "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features/"
-      },
-      "id": "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features"
-    },
-    {
-      "date": "2026-12-14",
-      "published": "2026-12-14T17:58:12+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Claude has a clever new trick for your iPhone Home Screen",
-        "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/"
-      },
-      "id": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets"
-    },
-    {
-      "date": "2026-12-14",
-      "published": "2026-12-14T18:51:20+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Apple shares 10 things to try with Siri AI after updating to iOS 27.3",
-        "url": "https://9to5mac.com/2026/12/14/apple-shares-10-things-to-try-with-siri-ai-after-updating-to-ios-27-3/"
-      },
-      "id": "https://9to5mac.com/2026/12/14/apple-shares-10-things-to-try-with-siri-ai-after-updating-to-ios-27-3"
-    },
-    {
-      "date": "2026-12-14",
-      "published": "2026-12-14T18:15:51+00:00",
-      "source": "9to5Mac",
-      "en": {
-        "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
-        "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
-      },
-      "id": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch"
-    },
-    {
-      "date": "2026-12-14",
-      "published": "2026-12-14T18:28:46.506000+00:00",
-      "source": "Apple Newsroom",
-      "en": {
-        "title": "10 things to try with Siri AI",
-        "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
-      },
-      "zh": {
-        "title": "試試 Siri AI 的 10 種用法",
-        "url": "https://www.apple.com/tw/newsroom/2026/12/things-to-try-with-siri-ai/"
-      },
-      "id": "apple:things-to-try-with-siri-ai"
-    },
-    {
-      "date": "2026-12-14",
-      "published": "2026-12-14T18:31:09.857000+00:00",
-      "source": "Apple Newsroom",
-      "zh": {
-        "title": "Siri AI 今日推出繁體中文版",
-        "url": "https://www.apple.com/tw/newsroom/2026/12/siri-ai-is-available-today/"
-      },
-      "id": "apple:siri-ai-is-available-today"
     }
   ],
   "reports": [
+    {
+      "executedAt": "2027-01-01T08:24:50+08:00",
+      "from": "2026-12-26",
+      "to": "2027-01-01",
+      "stories": [
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T14:25:16+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone users now getting new payout from $95 million Siri settlement",
+            "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T15:25:28+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+            "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T17:10:35+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+            "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T16:07:38+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+            "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T18:31:52+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
+            "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T13:42:15+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "9to5Mac Product of the Year: iPhone Duo",
+            "url": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T14:58:50+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "New iPhone 20 Pro leak signals an unexpected size change",
+            "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T19:45:59+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 28: Three new iPhone features rumored for next year",
+            "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2026-12-31T08:24:39+08:00",
       "from": "2026-12-25",
