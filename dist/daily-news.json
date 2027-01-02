@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T08:24:50+08:00",
+  "checkedAt": "2027-01-02T08:23:23+08:00",
   "unavailable": [],
   "stories": [
     {
@@ -1204,6 +1204,94 @@
     }
   ],
   "reports": [
+    {
+      "executedAt": "2027-01-02T08:23:23+08:00",
+      "from": "2026-12-27",
+      "to": "2027-01-02",
+      "stories": [
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T14:25:16+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone users now getting new payout from $95 million Siri settlement",
+            "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T15:25:28+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+            "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T17:10:35+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+            "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T16:07:38+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+            "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T18:31:52+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
+            "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad"
+        },
+        {
+          "date": "2026-12-31",
+          "published": "2026-12-31T13:42:15+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "9to5Mac Product of the Year: iPhone Duo",
+            "url": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo/"
+          },
+          "id": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T14:58:50+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "New iPhone 20 Pro leak signals an unexpected size change",
+            "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change"
+        },
+        {
+          "date": "2026-12-30",
+          "published": "2026-12-30T19:45:59+00:00",
+          "source": "9to5Mac",
+          "en": {
+            "title": "iOS 28: Three new iPhone features rumored for next year",
+            "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/"
+          },
+          "id": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year"
+        }
+      ],
+      "unavailable": []
+    },
     {
       "executedAt": "2027-01-01T08:24:50+08:00",
       "from": "2026-12-26",
